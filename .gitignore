@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+.env
+data/
+logs/
+cookies.json
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+docs/
+config/local.yaml
+.env.*
+!.env.example

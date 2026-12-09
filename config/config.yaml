@@ -1,0 +1,42 @@
+engine: antigravity
+x_account:
+  cookie_source: safari
+  batch_size: 20
+
+antigravity:
+  model: gemini-4-hydrogen-low
+  timeout_seconds: 120
+  max_per_cycle: 1
+
+sync:
+  interval_seconds: 300
+  download_media: true
+  export_markdown: true
+
+storage:
+  database_path: data/bookmarks.db
+  media_dir: data/media
+  archive_dir: data/archive
+  logs_dir: logs
+
+analysis:
+  language: it
+  mode: basic
+
+telegram:
+  enabled: false
+  send_photos: true
+  notify_on_new_bookmark: false
+
+# Backend alternativi, da scegliere esplicitamente.
+claude:
+  model: claude-sonnet-5-5
+  effort: high
+ollama:
+  model: gemma4:12b-it-q4_K_M
+  base_url: http://127.0.0.1:11434
+  num_ctx: 4096
+  num_predict: 512
+  max_per_cycle: 1
+gemini:
+  model: gemini-3.5-flash
